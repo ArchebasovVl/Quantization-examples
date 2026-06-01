@@ -1,0 +1,9 @@
+.venv
+data
+models
+
+*.pt
+*.log
+
+uv.lock
+

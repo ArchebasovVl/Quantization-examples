@@ -1,0 +1,13 @@
+[project]
+name = "quantization-examples"
+version = "1.0.0"
+description = "A set of static/dynamic quantization examples and metrics for them."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.4.4",
+    "tiny-imagenet-torch>=0.1.0",
+    "torch>=2.11.0",
+    "torchvision>=0.26.0",
+    "tqdm>=4.67.3",
+]
